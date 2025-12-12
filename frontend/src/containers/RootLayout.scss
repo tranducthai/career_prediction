@@ -1,0 +1,8 @@
+@use "../style/variables" as variables;
+div {
+  margin: 0;
+  padding: 0;
+}
+.root-background {
+  background-color: variables.$colormain;
+}

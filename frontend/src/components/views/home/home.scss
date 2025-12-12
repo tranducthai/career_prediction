@@ -1,0 +1,58 @@
+@use "../../../style/variables" as variables;
+
+.home {
+  .survey-container {
+    max-width: 100%;
+    width: 1000px;
+
+    // background-color: variables.$colorsub;
+
+    margin-bottom: 10rem;
+    margin: auto;
+
+    padding: 1em;
+
+    .survay-name {
+      text-align: center;
+      color: variables.$color-header;
+    }
+    .question-block {
+      background-color: variables.$colorsub;
+
+      width: 100%;
+
+      padding: 2em;
+      border-radius: 2em;
+      margin: 3em 0em;
+      .question {
+        font-size: large;
+      }
+      label {
+        max-width: 23%;
+        width: 200px;
+      }
+    }
+    .category {
+      width: 100%;
+      text-align: center;
+      color: variables.$colorHigh;
+    }
+    p {
+      color: variables.$common-text-color;
+    }
+    .button-submit {
+      display: block;
+
+      max-width: 60%;
+      width: 300px;
+
+      background-color: variables.$colorsub;
+
+      border-radius: 0.2em;
+      border: solid 1px variables.$colorHigh;
+
+      margin-bottom: 10rem;
+      margin: auto;
+    }
+  }
+}

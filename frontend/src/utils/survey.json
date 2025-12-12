@@ -1,0 +1,526 @@
+{
+  "vi": [
+    {
+      "category": "Ngôn ngữ",
+      "questions": [
+        {
+          "id": 1,
+          "text": "Bạn có dễ dàng diễn đạt ý tưởng bằng lời nói hoặc viết không?",
+          "options": ["Không dễ", "Đôi khi", "Khá tốt", "Rất tốt"]
+        },
+        {
+          "id": 2,
+          "text": "Bạn có thích chơi với các từ ngữ, viết truyện, thơ hoặc nhật ký không?",
+          "options": ["Không thích", "Thỉnh thoảng", "Khá thích", "Rất thích"]
+        },
+        {
+          "id": 3,
+          "text": "Bạn có thường tự tin khi trình bày trước lớp hoặc đám đông không?",
+          "options": ["Không", "Hiếm khi", "Khá tự tin", "Rất tự tin"]
+        },
+        {
+          "id": 4,
+          "text": "Bạn có hay được khen là nói chuyện logic, dễ hiểu không?",
+          "options": [
+            "Không bao giờ",
+            "Thỉnh thoảng",
+            "Khá thường xuyên",
+            "Luôn luôn"
+          ]
+        },
+        {
+          "id": 5,
+          "text": "Bạn có thích tham gia tranh luận hoặc thuyết trình không?",
+          "options": ["Không thích", "Ít khi", "Khá thích", "Rất thích"]
+        }
+      ]
+    },
+    {
+      "category": "Âm nhạc",
+      "questions": [
+        {
+          "id": 6,
+          "text": "Bạn có thể dễ dàng cảm nhận giai điệu hoặc nhịp điệu?",
+          "options": ["Không thể", "Thỉnh thoảng", "Khá tốt", "Rất tốt"]
+        },
+        {
+          "id": 7,
+          "text": "Bạn có thích nghe nhạc hoặc hát theo không?",
+          "options": ["Không thích", "Thỉnh thoảng", "Khá thích", "Rất thích"]
+        },
+        {
+          "id": 8,
+          "text": "Bạn có thể học chơi nhạc cụ nhanh chóng?",
+          "options": ["Không", "Khá chậm", "Khá nhanh", "Rất nhanh"]
+        },
+        {
+          "id": 9,
+          "text": "Bạn có nhớ được giai điệu của bài hát sau khi nghe vài lần?",
+          "options": ["Không nhớ", "Nhớ một phần", "Nhớ khá rõ", "Nhớ rất rõ"]
+        },
+        {
+          "id": 10,
+          "text": "Bạn có thích tham gia các hoạt động liên quan đến âm nhạc không?",
+          "options": ["Không thích", "Ít khi", "Khá thích", "Rất thích"]
+        }
+      ]
+    },
+    {
+      "category": "Thể thao",
+      "questions": [
+        {
+          "id": 11,
+          "text": "Bạn có dễ dàng học các kỹ năng vận động như thể dục, thể thao không?",
+          "options": ["Không dễ", "Ít khi", "Khá dễ", "Rất dễ"]
+        },
+        {
+          "id": 12,
+          "text": "Bạn có thích hoạt động ngoài trời hoặc vận động cơ thể không?",
+          "options": ["Không thích", "Ít khi", "Khá thích", "Rất thích"]
+        },
+        {
+          "id": 13,
+          "text": "Bạn có thường cảm thấy tự nhiên trong các môn thể thao?",
+          "options": ["Không", "Hiếm khi", "Khá thường", "Rất thường"]
+        },
+        {
+          "id": 14,
+          "text": "Bạn có thể điều khiển cơ thể chính xác không?",
+          "options": ["Không thể", "Khá khó", "Khá tốt", "Rất tốt"]
+        },
+        {
+          "id": 15,
+          "text": "Bạn có phản xạ nhanh trong các tình huống cần di chuyển không?",
+          "options": ["Không", "Hiếm khi", "Khá nhanh", "Rất nhanh"]
+        }
+      ]
+    },
+    {
+      "category": "Logic toán học",
+      "questions": [
+        {
+          "id": 16,
+          "text": "Bạn có thích giải toán hoặc các bài logic không?",
+          "options": ["Không thích", "Ít khi", "Khá thích", "Rất thích"]
+        },
+        {
+          "id": 17,
+          "text": "Bạn có dễ dàng nhận ra quy luật hoặc mô hình không?",
+          "options": ["Không thể", "Thỉnh thoảng", "Khá tốt", "Rất tốt"]
+        },
+        {
+          "id": 18,
+          "text": "Bạn có giỏi trong việc suy luận hoặc lập luận không?",
+          "options": ["Không", "Hiếm khi", "Khá giỏi", "Rất giỏi"]
+        },
+        {
+          "id": 19,
+          "text": "Bạn có thích chơi các trò chơi trí tuệ như cờ vua hay sudoku?",
+          "options": ["Không thích", "Ít khi", "Khá thích", "Rất thích"]
+        },
+        {
+          "id": 20,
+          "text": "Bạn có tự tin với các bài toán suy luận không?",
+          "options": ["Không tự tin", "Ít tự tin", "Khá tự tin", "Rất tự tin"]
+        }
+      ]
+    },
+    {
+      "category": "Cảm quan không gian",
+      "questions": [
+        {
+          "id": 21,
+          "text": "Bạn có dễ dàng hình dung đồ vật trong không gian không?",
+          "options": ["Không dễ", "Thỉnh thoảng", "Khá dễ", "Rất dễ"]
+        },
+        {
+          "id": 22,
+          "text": "Bạn thích vẽ hoặc làm việc với hình ảnh không?",
+          "options": ["Không thích", "Ít khi", "Khá thích", "Rất thích"]
+        },
+        {
+          "id": 23,
+          "text": "Bạn có dễ nhớ đường đi hoặc bản đồ không?",
+          "options": ["Không dễ", "Khó nhớ", "Khá dễ", "Rất dễ"]
+        },
+        {
+          "id": 24,
+          "text": "Bạn có thích lắp ghép mô hình hoặc chơi game xây dựng không?",
+          "options": ["Không thích", "Ít khi", "Khá thích", "Rất thích"]
+        },
+        {
+          "id": 25,
+          "text": "Bạn có thể tưởng tượng ra hình dáng hoặc cách hoạt động của một vật không?",
+          "options": ["Không thể", "Khá khó", "Khá dễ", "Rất dễ"]
+        }
+      ]
+    },
+    {
+      "category": "Kỹ nãng xã hội",
+      "questions": [
+        {
+          "id": 26,
+          "text": "Bạn có dễ dàng kết bạn và giao tiếp với người khác không?",
+          "options": ["Không dễ", "Ít khi", "Khá dễ", "Rất dễ"]
+        },
+        {
+          "id": 27,
+          "text": "Bạn có thường là người kết nối mọi người trong nhóm không?",
+          "options": ["Không", "Ít khi", "Khá thường", "Rất thường"]
+        },
+        {
+          "id": 28,
+          "text": "Bạn có khả năng lắng nghe và hiểu cảm xúc của người khác?",
+          "options": ["Không có", "Ít khi", "Khá tốt", "Rất tốt"]
+        },
+        {
+          "id": 29,
+          "text": "Bạn có thích làm việc nhóm hoặc tham gia các hoạt động xã hội không?",
+          "options": ["Không thích", "Ít khi", "Khá thích", "Rất thích"]
+        },
+        {
+          "id": 30,
+          "text": "Bạn có thường được bạn bè tìm đến để xin lời khuyên?",
+          "options": ["Không", "Hiếm khi", "Khá thường", "Rất thường"]
+        }
+      ]
+    },
+    {
+      "category": "Nội tâm",
+      "questions": [
+        {
+          "id": 31,
+          "text": "Bạn có thói quen tự đặt câu hỏi và suy nghĩ về bản thân?",
+          "options": [
+            "Không bao giờ",
+            "Thỉnh thoảng",
+            "Thường xuyên",
+            "Luôn luôn"
+          ]
+        },
+        {
+          "id": 32,
+          "text": "Bạn có dễ dàng chọn mục tiêu cá nhân và kiên trì theo đuổi không?",
+          "options": ["Không dễ", "Ít khi", "Khá dễ", "Rất dễ"]
+        },
+        {
+          "id": 33,
+          "text": "Bạn có biết rõ điểm mạnh và điểm yếu của bản thân không?",
+          "options": ["Không biết", "Khó nhận biết", "Khá rõ", "Rất rõ"]
+        },
+        {
+          "id": 34,
+          "text": "Bạn có thích làm việc một mình để tập trung cao độ không?",
+          "options": ["Không thích", "Ít khi", "Khá thích", "Rất thích"]
+        },
+        {
+          "id": 35,
+          "text": "Bạn có thường xuyên suy ngẫm về cảm xúc và suy nghĩ của mình?",
+          "options": ["Không", "Ít khi", "Khá thường", "Rất thường"]
+        }
+      ]
+    },
+    {
+      "category": "Tự nhiên",
+      "questions": [
+        {
+          "id": 36,
+          "text": "Bạn có thích tìm hiểu về thiên nhiên, thực vật hoặc động vật không?",
+          "options": ["Không thích", "Ít khi", "Khá thích", "Rất thích"]
+        },
+        {
+          "id": 37,
+          "text": "Bạn có nhận ra sự thay đổi trong môi trường xung quanh không?",
+          "options": ["Không nhận ra", "Ít khi", "Khá rõ", "Rất rõ"]
+        },
+        {
+          "id": 38,
+          "text": "Bạn có thích các môn học như sinh học hoặc địa lý không?",
+          "options": ["Không thích", "Ít khi", "Khá thích", "Rất thích"]
+        },
+        {
+          "id": 39,
+          "text": "Bạn có quan tâm đến các vấn đề môi trường hoặc bảo tồn thiên nhiên?",
+          "options": [
+            "Không quan tâm",
+            "Ít quan tâm",
+            "Khá quan tâm",
+            "Rất quan tâm"
+          ]
+        },
+        {
+          "id": 40,
+          "text": "Bạn có thích tham gia hoạt động ngoài trời như khám phá rừng, biển không?",
+          "options": ["Không thích", "Ít khi", "Khá thích", "Rất thích"]
+        }
+      ]
+    }
+  ],
+  "en": [
+    {
+      "category": "Linguistic",
+      "questions": [
+        {
+          "id": 1,
+          "text": "Do you easily express ideas verbally or in writing?",
+          "options": ["Not easily", "Sometimes", "Fairly well", "Very well"]
+        },
+        {
+          "id": 2,
+          "text": "Do you enjoy playing with words, writing stories, poems, or journals?",
+          "options": [
+            "Don't enjoy",
+            "Occasionally",
+            "Quite enjoy",
+            "Really enjoy"
+          ]
+        },
+        {
+          "id": 3,
+          "text": "Are you often confident when presenting in front of others?",
+          "options": ["No", "Rarely", "Fairly confident", "Very confident"]
+        },
+        {
+          "id": 4,
+          "text": "Are you often praised for logical and clear communication?",
+          "options": ["Never", "Sometimes", "Quite often", "Always"]
+        },
+        {
+          "id": 5,
+          "text": "Do you enjoy participating in debates or presentations?",
+          "options": ["Don't enjoy", "Rarely", "Quite enjoy", "Really enjoy"]
+        }
+      ]
+    },
+    {
+      "category": "Musical",
+      "questions": [
+        {
+          "id": 6,
+          "text": "Can you easily feel rhythms or melodies?",
+          "options": ["Can't feel", "Sometimes", "Quite well", "Very well"]
+        },
+        {
+          "id": 7,
+          "text": "Do you enjoy listening to music or singing along?",
+          "options": [
+            "Don't enjoy",
+            "Occasionally",
+            "Quite enjoy",
+            "Really enjoy"
+          ]
+        },
+        {
+          "id": 8,
+          "text": "Can you learn musical instruments quickly?",
+          "options": ["No", "Quite slow", "Quite fast", "Very fast"]
+        },
+        {
+          "id": 9,
+          "text": "Do you remember melodies after hearing them a few times?",
+          "options": [
+            "Don't remember",
+            "Remember partially",
+            "Quite well",
+            "Very well"
+          ]
+        },
+        {
+          "id": 10,
+          "text": "Do you enjoy participating in musical activities?",
+          "options": ["Don't enjoy", "Rarely", "Quite enjoy", "Really enjoy"]
+        }
+      ]
+    },
+    {
+      "category": "Bodily",
+      "questions": [
+        {
+          "id": 11,
+          "text": "Do you easily learn movement skills like in sports?",
+          "options": ["Not easily", "Rarely", "Quite easily", "Very easily"]
+        },
+        {
+          "id": 12,
+          "text": "Do you enjoy outdoor or physical activities?",
+          "options": ["Don't enjoy", "Rarely", "Quite enjoy", "Really enjoy"]
+        },
+        {
+          "id": 13,
+          "text": "Do you feel natural in sports?",
+          "options": ["No", "Rarely", "Quite often", "Very often"]
+        },
+        {
+          "id": 14,
+          "text": "Can you control your body precisely?",
+          "options": ["Can't", "Quite hard", "Quite well", "Very well"]
+        },
+        {
+          "id": 15,
+          "text": "Do you have quick reflexes in physical situations?",
+          "options": ["No", "Rarely", "Quite quick", "Very quick"]
+        }
+      ]
+    },
+    {
+      "category": "Logical-Mathematical",
+      "questions": [
+        {
+          "id": 16,
+          "text": "Do you enjoy solving math or logic problems?",
+          "options": ["Don't enjoy", "Rarely", "Quite enjoy", "Really enjoy"]
+        },
+        {
+          "id": 17,
+          "text": "Can you easily recognize patterns or rules?",
+          "options": ["Can't", "Sometimes", "Quite well", "Very well"]
+        },
+        {
+          "id": 18,
+          "text": "Are you good at reasoning or logical thinking?",
+          "options": ["No", "Rarely", "Quite good", "Very good"]
+        },
+        {
+          "id": 19,
+          "text": "Do you enjoy games like chess or puzzles?",
+          "options": ["Don't enjoy", "Rarely", "Quite enjoy", "Really enjoy"]
+        },
+        {
+          "id": 20,
+          "text": "Are you confident in reasoning-based subjects?",
+          "options": [
+            "Not confident",
+            "Little confident",
+            "Quite confident",
+            "Very confident"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Spatial-Visualization",
+      "questions": [
+        {
+          "id": 21,
+          "text": "Can you easily visualize objects in space?",
+          "options": ["Not easily", "Sometimes", "Quite easily", "Very easily"]
+        },
+        {
+          "id": 22,
+          "text": "Do you enjoy drawing or working with images?",
+          "options": ["Don't enjoy", "Rarely", "Quite enjoy", "Really enjoy"]
+        },
+        {
+          "id": 23,
+          "text": "Do you easily remember directions or maps?",
+          "options": ["Not easily", "Hardly", "Quite easily", "Very easily"]
+        },
+        {
+          "id": 24,
+          "text": "Do you enjoy building models or construction games?",
+          "options": ["Don't enjoy", "Rarely", "Quite enjoy", "Really enjoy"]
+        },
+        {
+          "id": 25,
+          "text": "Can you imagine how something works just by description?",
+          "options": ["Can't", "Quite difficult", "Quite easily", "Very easily"]
+        }
+      ]
+    },
+    {
+      "category": "Interpersonal",
+      "questions": [
+        {
+          "id": 26,
+          "text": "Do you easily make friends and communicate?",
+          "options": ["Not easily", "Rarely", "Quite easily", "Very easily"]
+        },
+        {
+          "id": 27,
+          "text": "Are you often the connector in a group?",
+          "options": ["No", "Rarely", "Quite often", "Very often"]
+        },
+        {
+          "id": 28,
+          "text": "Can you listen and understand others' feelings?",
+          "options": ["No", "Rarely", "Quite well", "Very well"]
+        },
+        {
+          "id": 29,
+          "text": "Do you enjoy group work or social activities?",
+          "options": ["Don't enjoy", "Rarely", "Quite enjoy", "Really enjoy"]
+        },
+        {
+          "id": 30,
+          "text": "Are you often asked for advice by friends?",
+          "options": ["No", "Rarely", "Quite often", "Very often"]
+        }
+      ]
+    },
+    {
+      "category": "Intrapersonal",
+      "questions": [
+        {
+          "id": 31,
+          "text": "Do you regularly reflect and ask yourself questions?",
+          "options": ["Never", "Sometimes", "Often", "Always"]
+        },
+        {
+          "id": 32,
+          "text": "Do you easily set personal goals and follow them?",
+          "options": ["Not easily", "Rarely", "Quite easily", "Very easily"]
+        },
+        {
+          "id": 33,
+          "text": "Are you aware of your strengths and weaknesses?",
+          "options": ["Not aware", "Hardly aware", "Quite aware", "Very aware"]
+        },
+        {
+          "id": 34,
+          "text": "Do you enjoy working alone to stay focused?",
+          "options": ["Don't enjoy", "Rarely", "Quite enjoy", "Really enjoy"]
+        },
+        {
+          "id": 35,
+          "text": "Do you often reflect on your emotions and thoughts?",
+          "options": ["No", "Rarely", "Quite often", "Very often"]
+        }
+      ]
+    },
+    {
+      "category": "Naturalist",
+      "questions": [
+        {
+          "id": 36,
+          "text": "Do you enjoy learning about nature, plants, or animals?",
+          "options": ["Don't enjoy", "Rarely", "Quite enjoy", "Really enjoy"]
+        },
+        {
+          "id": 37,
+          "text": "Do you notice changes in your surroundings?",
+          "options": ["Don't notice", "Rarely", "Quite well", "Very well"]
+        },
+        {
+          "id": 38,
+          "text": "Do you enjoy subjects like biology or geography?",
+          "options": ["Don't enjoy", "Rarely", "Quite enjoy", "Really enjoy"]
+        },
+        {
+          "id": 39,
+          "text": "Are you interested in environmental or conservation issues?",
+          "options": [
+            "Not interested",
+            "Slightly interested",
+            "Quite interested",
+            "Very interested"
+          ]
+        },
+        {
+          "id": 40,
+          "text": "Do you enjoy outdoor activities like exploring forests or beaches?",
+          "options": ["Don't enjoy", "Rarely", "Quite enjoy", "Really enjoy"]
+        }
+      ]
+    }
+  ]
+}

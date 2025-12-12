@@ -1,0 +1,12 @@
+const actionTypes = Object.freeze({
+  //app
+  APP_CHANGE_TO_VIETNAMESE: "APP_CHANGE_TO_VIETNAMESE",
+  APP_CHANGE_TO_ENGLISH: "APP_CHANGE_TO_ENGLISH",
+
+  //user
+  USER_LOGIN_SUCCESS: "USER_LOGIN_SUCESS",
+  USER_LOGIN_FAIL: "ADMIN_LOGIN_FAIL",
+  USER_LOGOUT: "PROCESS_LOGOUT",
+});
+
+export default actionTypes;

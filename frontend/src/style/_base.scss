@@ -1,0 +1,78 @@
+/*
+ * General styles
+ */
+@use "./variables" as variable;
+.content-container {
+  .title {
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: variable.$base-size + 4px;
+    margin-top: 15px;
+    color: variable.$colormain;
+  }
+  .content {
+    margin: 15px 30px;
+    box-shadow: 2px 2px 4px 0 variable.$box-shadow-color;
+    -webkit-box-shadow: 2px 2px 4px 0 variable.$box-shadow-color;
+  }
+}
+
+.modal {
+  .modal-dialog {
+    .modal-content {
+      .modal-header {
+        padding: 0 10px;
+        height: 35px;
+        background-color: variable.$colormain;
+        color: variable.$common-text-color;
+        .modal-title {
+          line-height: 35px;
+          font-weight: 500;
+          font-size: variable.$base-size + 1px;
+        }
+        .btn-close {
+          position: absolute;
+          color: variable.$common-text-color;
+          i {
+            line-height: 35px;
+            font-size: variable.$base-size + 2px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.text-button {
+  border: none;
+  background: none;
+  padding: 0;
+  margin: 0;
+
+  font-family: inherit;
+  font-size: inherit;
+  color: variable.$color-header;
+
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.on-hover-cursor:hover {
+  cursor: pointer;
+}
+
+.text-button:hover {
+  text-decoration: underline;
+}
+
+.ellipsis-2-lines {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2; /* số dòng tối đa */
+  overflow: hidden;
+}
+s {
+  text-decoration: none !important;
+}
